@@ -101,6 +101,15 @@ Open [http://localhost:3000](http://localhost:3000) in your browser.
 └── README.md
 ```
 
+## About This Project
+
+This project was built as part of the Next.js section of the course:
+
+**React - The Complete Guide (incl. Next.js, Redux)** by Maximilian Schwarzmüller.
+
+It was developed for learning and practicing Next.js Pages Router, MongoDB integration, API Routes, Static Site Generation (SSG), and Incremental Static Regeneration (ISR).
+
+
 ## License
 
 This project is available under the MIT License.
