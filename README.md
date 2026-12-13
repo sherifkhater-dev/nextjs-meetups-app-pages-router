@@ -4,6 +4,15 @@ A full-stack meetup application built with **Next.js Pages Router**, **React**, 
 
 The application allows users to browse available meetups, view detailed information about individual meetups, and create new meetups.
 
+## 🌐 Live Demo
+[Click Here]()
+
+## 📸 Preview
+
+![nextjs-meetups-app-pages-router](./public/site.png)
+
+
+
 ## Features
 
 - Browse all available meetups.
